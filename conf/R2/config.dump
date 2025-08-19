@@ -1,0 +1,15 @@
+hostname R2
+interface GigabitEthernet0/0
+ description to-R1
+ ip address 192.168.2.1 255.255.255.0
+ mtu 1500
+ bandwidth 1000000
+!
+interface GigabitEthernet0/1
+ description to-R4
+ ip address 40.0.0.1 255.255.255.0
+ mtu 1400
+ bandwidth 500000
+!
+router ospf 1
+ network 40.0.0.0 0.0.0.255 area 0

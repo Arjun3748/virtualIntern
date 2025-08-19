@@ -1,0 +1,447 @@
+[
+  {
+    "router": "R1",
+    "time": 1755623599.99625,
+    "msg": "listening on 10000 with neighbors [('R2', 10001), ('R3', 10002)]"
+  },
+  {
+    "router": "R2",
+    "time": 1755623599.9962995,
+    "msg": "listening on 10001 with neighbors [('R1', 10000), ('R4', 10003)]"
+  },
+  {
+    "router": "R3",
+    "time": 1755623599.9963274,
+    "msg": "listening on 10002 with neighbors [('R1', 10000), ('R4', 10003)]"
+  },
+  {
+    "router": "R4",
+    "time": 1755623599.996682,
+    "msg": "listening on 10003 with neighbors [('R2', 10001), ('R3', 10002)]"
+  },
+  {
+    "router": "R1",
+    "time": 1755623599.9974527,
+    "msg": "received from ('127.0.0.1', 63037): {'type': 'hello', 'from': 'R2', 'ts': 1755623599.9969575}"
+  },
+  {
+    "router": "R2",
+    "time": 1755623599.9975138,
+    "msg": "received from ('127.0.0.1', 63036): {'type': 'hello', 'from': 'R1', 'ts': 1755623599.9968457}"
+  },
+  {
+    "router": "R2",
+    "time": 1755623599.9975674,
+    "msg": "sent hello to R1:10000"
+  },
+  {
+    "router": "R1",
+    "time": 1755623599.9976327,
+    "msg": "sent hello to R2:10001"
+  },
+  {
+    "router": "R4",
+    "time": 1755623599.9976616,
+    "msg": "sent hello to R2:10001"
+  },
+  {
+    "router": "R2",
+    "time": 1755623599.9978359,
+    "msg": "received from ('127.0.0.1', 63038): {'type': 'hello', 'from': 'R4', 'ts': 1755623599.997271}"
+  },
+  {
+    "router": "R4",
+    "time": 1755623599.9979582,
+    "msg": "received from ('127.0.0.1', 63040): {'type': 'hello', 'from': 'R2', 'ts': 1755623599.9969575}"
+  },
+  {
+    "router": "R2",
+    "time": 1755623599.9980175,
+    "msg": "sent hello to R4:10003"
+  },
+  {
+    "router": "R1",
+    "time": 1755623599.9981215,
+    "msg": "received from ('127.0.0.1', 63039): {'type': 'hello', 'from': 'R3', 'ts': 1755623599.9975471}"
+  },
+  {
+    "router": "R3",
+    "time": 1755623599.9981613,
+    "msg": "received from ('127.0.0.1', 63041): {'type': 'hello', 'from': 'R1', 'ts': 1755623599.9968457}"
+  },
+  {
+    "router": "R1",
+    "time": 1755623599.998199,
+    "msg": "sent hello to R3:10002"
+  },
+  {
+    "router": "R3",
+    "time": 1755623599.9982145,
+    "msg": "sent hello to R1:10000"
+  },
+  {
+    "router": "R4",
+    "time": 1755623599.9988172,
+    "msg": "received from ('127.0.0.1', 63043): {'type': 'hello', 'from': 'R3', 'ts': 1755623599.9975471}"
+  },
+  {
+    "router": "R3",
+    "time": 1755623599.9988556,
+    "msg": "sent hello to R4:10003"
+  },
+  {
+    "router": "R3",
+    "time": 1755623600.0179229,
+    "msg": "received from ('127.0.0.1', 63042): {'type': 'hello', 'from': 'R4', 'ts': 1755623599.997271}"
+  },
+  {
+    "router": "R4",
+    "time": 1755623600.0180182,
+    "msg": "sent hello to R3:10002"
+  },
+  {
+    "router": "R1",
+    "time": 1755623602.0000548,
+    "msg": "received from ('127.0.0.1', 63047): {'type': 'hello', 'from': 'R2', 'ts': 1755623601.9989316}"
+  },
+  {
+    "router": "R2",
+    "time": 1755623602.0003002,
+    "msg": "sent hello to R1:10000"
+  },
+  {
+    "router": "R3",
+    "time": 1755623602.0004005,
+    "msg": "sent hello to R1:10000"
+  },
+  {
+    "router": "R1",
+    "time": 1755623602.0007954,
+    "msg": "received from ('127.0.0.1', 63048): {'type': 'hello', 'from': 'R3', 'ts': 1755623601.9993947}"
+  },
+  {
+    "router": "R4",
+    "time": 1755623602.0016544,
+    "msg": "received from ('127.0.0.1', 63049): {'type': 'hello', 'from': 'R2', 'ts': 1755623601.9989316}"
+  },
+  {
+    "router": "R2",
+    "time": 1755623602.0017352,
+    "msg": "sent hello to R4:10003"
+  },
+  {
+    "router": "R3",
+    "time": 1755623602.0019567,
+    "msg": "sent hello to R4:10003"
+  },
+  {
+    "router": "R4",
+    "time": 1755623602.0022488,
+    "msg": "received from ('127.0.0.1', 63050): {'type': 'hello', 'from': 'R3', 'ts': 1755623601.9993947}"
+  },
+  {
+    "router": "R2",
+    "time": 1755623602.0120246,
+    "msg": "received from ('127.0.0.1', 63046): {'type': 'hello', 'from': 'R1', 'ts': 1755623601.998786}"
+  },
+  {
+    "router": "R1",
+    "time": 1755623602.0122092,
+    "msg": "sent hello to R2:10001"
+  },
+  {
+    "router": "R1",
+    "time": 1755623602.0130851,
+    "msg": "sent hello to R3:10002"
+  },
+  {
+    "router": "R3",
+    "time": 1755623602.0131817,
+    "msg": "received from ('127.0.0.1', 63051): {'type': 'hello', 'from': 'R1', 'ts': 1755623601.998786}"
+  },
+  {
+    "router": "R4",
+    "time": 1755623602.0187292,
+    "msg": "sent hello to R2:10001"
+  },
+  {
+    "router": "R2",
+    "time": 1755623602.018848,
+    "msg": "received from ('127.0.0.1', 63052): {'type': 'hello', 'from': 'R4', 'ts': 1755623602.0183325}"
+  },
+  {
+    "router": "R4",
+    "time": 1755623602.0193117,
+    "msg": "sent hello to R3:10002"
+  },
+  {
+    "router": "R3",
+    "time": 1755623602.0193648,
+    "msg": "received from ('127.0.0.1', 63053): {'type': 'hello', 'from': 'R4', 'ts': 1755623602.0183325}"
+  },
+  {
+    "router": "R1",
+    "time": 1755623604.0040438,
+    "msg": "received from ('127.0.0.1', 63055): {'type': 'hello', 'from': 'R3', 'ts': 1755623604.0028677}"
+  },
+  {
+    "router": "R2",
+    "time": 1755623604.0042076,
+    "msg": "sent hello to R1:10000"
+  },
+  {
+    "router": "R3",
+    "time": 1755623604.0044034,
+    "msg": "sent hello to R1:10000"
+  },
+  {
+    "router": "R1",
+    "time": 1755623604.0048609,
+    "msg": "received from ('127.0.0.1', 63054): {'type': 'hello', 'from': 'R2', 'ts': 1755623604.0027423}"
+  },
+  {
+    "router": "R4",
+    "time": 1755623604.0058012,
+    "msg": "received from ('127.0.0.1', 63056): {'type': 'hello', 'from': 'R2', 'ts': 1755623604.0027423}"
+  },
+  {
+    "router": "R2",
+    "time": 1755623604.0058672,
+    "msg": "sent hello to R4:10003"
+  },
+  {
+    "router": "R2",
+    "time": 1755623604.0161006,
+    "msg": "received from ('127.0.0.1', 63058): {'type': 'hello', 'from': 'R1', 'ts': 1755623604.0141995}"
+  },
+  {
+    "router": "R1",
+    "time": 1755623604.016235,
+    "msg": "sent hello to R2:10001"
+  },
+  {
+    "router": "R3",
+    "time": 1755623604.017197,
+    "msg": "received from ('127.0.0.1', 63059): {'type': 'hello', 'from': 'R1', 'ts': 1755623604.0141995}"
+  },
+  {
+    "router": "R1",
+    "time": 1755623604.017321,
+    "msg": "sent hello to R3:10002"
+  },
+  {
+    "router": "R4",
+    "time": 1755623604.027827,
+    "msg": "received from ('127.0.0.1', 63057): {'type': 'hello', 'from': 'R3', 'ts': 1755623604.0028677}"
+  },
+  {
+    "router": "R3",
+    "time": 1755623604.027985,
+    "msg": "sent hello to R4:10003"
+  },
+  {
+    "router": "R2",
+    "time": 1755623604.043788,
+    "msg": "received from ('127.0.0.1', 63060): {'type': 'hello', 'from': 'R4', 'ts': 1755623604.0198991}"
+  },
+  {
+    "router": "R4",
+    "time": 1755623604.044244,
+    "msg": "sent hello to R2:10001"
+  },
+  {
+    "router": "R4",
+    "time": 1755623604.0454462,
+    "msg": "sent hello to R3:10002"
+  },
+  {
+    "router": "R3",
+    "time": 1755623604.0456722,
+    "msg": "received from ('127.0.0.1', 63061): {'type': 'hello', 'from': 'R4', 'ts': 1755623604.0198991}"
+  },
+  {
+    "router": "R1",
+    "time": 1755623606.0180244,
+    "msg": "received from ('127.0.0.1', 63062): {'type': 'hello', 'from': 'R2', 'ts': 1755623606.0065925}"
+  },
+  {
+    "router": "R2",
+    "time": 1755623606.0180821,
+    "msg": "sent hello to R1:10000"
+  },
+  {
+    "router": "R1",
+    "time": 1755623606.0183148,
+    "msg": "sent hello to R2:10001"
+  },
+  {
+    "router": "R2",
+    "time": 1755623606.0183587,
+    "msg": "received from ('127.0.0.1', 63063): {'type': 'hello', 'from': 'R1', 'ts': 1755623606.0178678}"
+  },
+  {
+    "router": "R4",
+    "time": 1755623606.0184767,
+    "msg": "received from ('127.0.0.1', 63064): {'type': 'hello', 'from': 'R2', 'ts': 1755623606.0065925}"
+  },
+  {
+    "router": "R2",
+    "time": 1755623606.0185275,
+    "msg": "sent hello to R4:10003"
+  },
+  {
+    "router": "R1",
+    "time": 1755623606.0186682,
+    "msg": "sent hello to R3:10002"
+  },
+  {
+    "router": "R3",
+    "time": 1755623606.0186958,
+    "msg": "received from ('127.0.0.1', 63065): {'type': 'hello', 'from': 'R1', 'ts': 1755623606.0178678}"
+  },
+  {
+    "router": "R3",
+    "time": 1755623606.0297856,
+    "msg": "sent hello to R1:10000"
+  },
+  {
+    "router": "R1",
+    "time": 1755623606.0299184,
+    "msg": "received from ('127.0.0.1', 63066): {'type': 'hello', 'from': 'R3', 'ts': 1755623606.0288577}"
+  },
+  {
+    "router": "R3",
+    "time": 1755623606.0308826,
+    "msg": "sent hello to R4:10003"
+  },
+  {
+    "router": "R4",
+    "time": 1755623606.031006,
+    "msg": "received from ('127.0.0.1', 63067): {'type': 'hello', 'from': 'R3', 'ts': 1755623606.0288577}"
+  },
+  {
+    "router": "R2",
+    "time": 1755623606.0472248,
+    "msg": "received from ('127.0.0.1', 63068): {'type': 'hello', 'from': 'R4', 'ts': 1755623606.045974}"
+  },
+  {
+    "router": "R4",
+    "time": 1755623606.04741,
+    "msg": "sent hello to R2:10001"
+  },
+  {
+    "router": "R3",
+    "time": 1755623606.0487576,
+    "msg": "received from ('127.0.0.1', 63069): {'type': 'hello', 'from': 'R4', 'ts': 1755623606.045974}"
+  },
+  {
+    "router": "R4",
+    "time": 1755623606.0488906,
+    "msg": "sent hello to R3:10002"
+  },
+  {
+    "router": "R1",
+    "time": 1755623608.0323927,
+    "msg": "received from ('127.0.0.1', 63071): {'type': 'hello', 'from': 'R3', 'ts': 1755623608.031504}"
+  },
+  {
+    "router": "R3",
+    "time": 1755623608.0325065,
+    "msg": "sent hello to R1:10000"
+  },
+  {
+    "router": "R2",
+    "time": 1755623608.0345812,
+    "msg": "received from ('127.0.0.1', 63070): {'type': 'hello', 'from': 'R1', 'ts': 1755623608.0194569}"
+  },
+  {
+    "router": "R1",
+    "time": 1755623608.034705,
+    "msg": "sent hello to R2:10001"
+  },
+  {
+    "router": "R1",
+    "time": 1755623608.035762,
+    "msg": "sent hello to R3:10002"
+  },
+  {
+    "router": "R3",
+    "time": 1755623608.0358949,
+    "msg": "received from ('127.0.0.1', 63073): {'type': 'hello', 'from': 'R1', 'ts': 1755623608.0194569}"
+  },
+  {
+    "router": "R3",
+    "time": 1755623608.0501788,
+    "msg": "sent hello to R4:10003"
+  },
+  {
+    "router": "R4",
+    "time": 1755623608.0504098,
+    "msg": "received from ('127.0.0.1', 63072): {'type': 'hello', 'from': 'R3', 'ts': 1755623608.031504}"
+  },
+  {
+    "router": "R4",
+    "time": 1755623608.8545456,
+    "msg": "failed to send to R2:10001 -> timed out"
+  },
+  {
+    "router": "R4",
+    "time": 1755623608.8554816,
+    "msg": "sent hello to R3:10002"
+  },
+  {
+    "router": "R3",
+    "time": 1755623608.8555567,
+    "msg": "received from ('127.0.0.1', 63075): {'type': 'hello', 'from': 'R4', 'ts': 1755623608.0508008}"
+  },
+  {
+    "router": "R1",
+    "time": 1755623610.061959,
+    "msg": "received from ('127.0.0.1', 51310): {'type': 'hello', 'from': 'R3', 'ts': 1755623610.0514734}"
+  },
+  {
+    "router": "R3",
+    "time": 1755623610.0621,
+    "msg": "sent hello to R1:10000"
+  },
+  {
+    "router": "R4",
+    "time": 1755623610.0630114,
+    "msg": "received from ('127.0.0.1', 51311): {'type': 'hello', 'from': 'R3', 'ts': 1755623610.0514734}"
+  },
+  {
+    "router": "R3",
+    "time": 1755623610.06309,
+    "msg": "sent hello to R4:10003"
+  },
+  {
+    "router": "R1",
+    "time": 1755623610.8377385,
+    "msg": "failed to send to R2:10001 -> timed out"
+  },
+  {
+    "router": "R1",
+    "time": 1755623610.8391402,
+    "msg": "sent hello to R3:10002"
+  },
+  {
+    "router": "R3",
+    "time": 1755623610.8393571,
+    "msg": "received from ('127.0.0.1', 51312): {'type': 'hello', 'from': 'R1', 'ts': 1755623610.0361967}"
+  },
+  {
+    "router": "R4",
+    "time": 1755623611.660772,
+    "msg": "failed to send to R2:10001 -> timed out"
+  },
+  {
+    "router": "R4",
+    "time": 1755623611.6630018,
+    "msg": "sent hello to R3:10002"
+  },
+  {
+    "router": "R3",
+    "time": 1755623611.6633961,
+    "msg": "received from ('127.0.0.1', 51314): {'type': 'hello', 'from': 'R4', 'ts': 1755623610.8556578}"
+  }
+]
